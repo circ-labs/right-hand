@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Правая рука",
   "description": "Панель для скриншотов и записей экрана на Mac и Windows. Свежие снимки появляются у края экрана. Их можно найти, закрепить, просмотреть и перетащить в документ или мессенджер. История хранится на компьютере.",
-  "cover": "assets/cover.jpg",
+  "cover": "assets/hero.png",
   "icon": "assets/icon.png",
   "install": {
     "mac": "RightHand.app",
